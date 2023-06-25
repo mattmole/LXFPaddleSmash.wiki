@@ -1,23 +1,19 @@
 Levels are defined using a configuration file, with the following format
 
-<blockquote>
+> [LEVEL]
+> number = 1
+> name = Easy peasy
+> difficulty = Easy
+> audio = sounds/powerful-beat-121791.mp3
+> background = images/jeremy-thomas-E0AHdsENmDg-unsplash.jpg
+> powertime = 10
+> countdown = 90
+> lives = 5
 
-[LEVEL]
-number = 1
-name = Easy peasy
-difficulty = Easy
-audio = sounds/powerful-beat-121791.mp3
-background = images/jeremy-thomas-E0AHdsENmDg-unsplash.jpg
-powertime = 10
-countdown = 90
-lives = 5
-
-[BRICKS]
-row1 = 1,1,1,1,1,1,1,1,1,1
-row2 = 1,2,1,1,1,1,1,1,1,4
-row3 = 1,1,3,1,1,1,1,1,1,4
-row4 = 3,1,1,4,1,1,1,1,1,3
-row5 = 4:1
-row6 = 2:4
-
-</blockquote>
+> [BRICKS]
+> row1 = 1,1,1,1,1,1,1,1,1,1
+> row2 = 1,2,1,1,1,1,1,1,1,4
+> row3 = 1,1,3,1,1,1,1,1,1,4
+> row4 = 3,1,1,4,1,1,1,1,1,3
+> row5 = 4:1
+> row6 = 2:4
