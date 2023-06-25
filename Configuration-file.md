@@ -1,6 +1,6 @@
 Levels are defined using a configuration file, with the following format
 
-> 
+```
 
 [LEVEL]
 number = 1
@@ -19,3 +19,5 @@ row3 = 1,1,3,1,1,1,1,1,1,4
 row4 = 3,1,1,4,1,1,1,1,1,3
 row5 = 4:1
 row6 = 2:4
+
+```
